@@ -5,5 +5,5 @@
 3. Luego activamos el entorno virtual`source <directorio_entorno_venv>/bin/activate`.
 4. Ahora corremos el notebook, y especificamos el puerto necesario `jupyter-notebook --no-browser --port=8889 --NotebookApp.password=''`.
 5. Ahora basta con usar la url que nos indica la terminal, cambiando el puerto al indicado. 
-6. Ahora podemos salir del screen con CTRL+SHIFT+A. 
+6. Ahora podemos salir del screen con CTRL+SHIFT+D. 
 
